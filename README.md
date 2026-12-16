@@ -239,7 +239,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add languages, fonts and trans
 
 ## License
 
-[MIT](LICENSE). The bundled Noto Sans Kannada font is licensed under the [SIL Open Font License 1.1](pdf_linguist/fonts/OFL.txt).
+MIT, see [LICENSE](LICENSE). The bundled font `pdf_linguist/fonts/NotoSansKannada-Variable.ttf` is not covered by the MIT license. It is distributed under the SIL Open Font License 1.1; see [OFL.txt](pdf_linguist/fonts/OFL.txt).
 
 ## Acknowledgements
 
